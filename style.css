@@ -1,0 +1,32 @@
+body {
+  background-color: rgb(230, 171, 245);
+
+}
+
+.player {
+  background-color: transparent !important;
+  background-image: url("lukas.png") !important;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+.obstacle {
+  background-color: rgb(172, 68, 203) !important;
+}
+.coin {
+  background-color: transparent !important;
+  background-image: url("monster.png") !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  width: 25px !important;
+  height: 50px !important;
+}
+#deadly {
+  background-color: transparent !important;
+  border: none !important;
+  background-image: url("spike.png") !important;
+  background-size: contain !important;
+  /* background-repeat: no-repeat !important; */
+  background-position: center !important;
+}
